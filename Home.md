@@ -4,5 +4,7 @@
 **Usefull Atom packages**
 
 [remote-atom edit files via ssh](https://atom.io/packages/remote-atom)
+
 [script runs code in editor](https://atom.io/packages/script)
+
 [graphviz-preview visualizes DOT files](https://atom.io/packages/graphviz-preview)
